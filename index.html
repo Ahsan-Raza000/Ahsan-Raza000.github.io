@@ -3,226 +3,335 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ahsan Raza | Android & Mobile Developer</title>
-<meta name="description" content="Ahsan Raza, Android developer building VoIP/SIP calling, eSIM and production mobile apps with Kotlin, Jetpack Compose and Flutter.">
-<style>
-:root{
-  --bg:#140b24; --surface:#1f1336; --line:#38265c; --text:#f3eefe; --muted:#b3a3d1;
-  --accent:#c8f542; --accent-ink:#1b2400; --chip:#2b1b49;
-}
-@media (prefers-color-scheme: light){
-  :root:not([data-theme="dark"]){--bg:#f6f3ff;--surface:#fff;--line:#e2dafb;--text:#1e1238;--muted:#665a85;--accent:#6d28d9;--accent-ink:#fff;--chip:#ece6ff}
-}
-:root[data-theme="light"]{--bg:#f6f3ff;--surface:#fff;--line:#e2dafb;--text:#1e1238;--muted:#665a85;--accent:#6d28d9;--accent-ink:#fff;--chip:#ece6ff}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:inherit}
-.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;justify-content:space-between;height:60px}
-nav .logo{font-weight:700;text-decoration:none}
-nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;align-items:center}
-nav ul a{text-decoration:none;color:var(--muted);font-size:.95rem}
-nav ul a:hover{color:var(--text)}
-#theme{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:5px 9px;cursor:pointer}
-section{padding:72px 0}
-h2{font-size:1.9rem;margin:0 0 8px;letter-spacing:-.02em}
-.sub{color:var(--muted);margin:0 0 32px}
-.hero{padding:88px 20px 56px}
-body{background-image:radial-gradient(700px 420px at 85% 0,color-mix(in srgb,var(--accent) 16%,transparent),transparent);background-repeat:no-repeat}
-.hero .kicker{color:var(--accent);font-weight:600;font-size:.95rem}
-.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;margin:10px 0 18px;letter-spacing:-.03em}
-.hero p{max-width:640px;color:var(--muted);font-size:1.1rem}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-block;padding:11px 20px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid var(--line)}
-.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.btn:hover{filter:brightness(1.08)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
-.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
-.stat b{display:block;font-size:1.5rem}
-.stat span{color:var(--muted);font-size:.9rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
-.card h3{margin:0;font-size:1.15rem}
-.card p{margin:0;color:var(--muted);font-size:.97rem}
-.card.featured{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
-.tag{font-size:.75rem;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
-.chip{background:var(--chip);border-radius:999px;padding:3px 11px;font-size:.8rem;color:var(--muted)}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.skills h3{font-size:1rem;margin:0 0 10px}
-.timeline{border-left:2px solid var(--line);margin-left:6px;padding-left:26px}
-.job{position:relative;margin-bottom:34px}
-.job::before{content:"";position:absolute;left:-33px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
-.job h3{margin:0;font-size:1.1rem}
-.job .meta{color:var(--muted);font-size:.9rem;margin-bottom:8px}
-.job ul{margin:0;padding-left:18px;color:var(--muted)}
-.job li{margin-bottom:4px}
-.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-.contact{text-align:center}
-.contact p{color:var(--muted);max-width:520px;margin:0 auto 24px}
-.links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem;text-align:center}
-@media (max-width:640px){nav ul li:not(:last-child){display:none}section{padding:52px 0}.stats{grid-template-columns:repeat(2,1fr)}}
-</style>
+<title>Ahsan Raza | Android &amp; Mobile Developer</title>
+<meta name="description" content="Ahsan Raza, Android and mobile developer in Islamabad. Kotlin, Jetpack Compose, Flutter, VoIP/SIP calling, eSIM and full stack web projects.">
+<link rel="canonical" href="https://ahsan-raza000.github.io/">
+<meta name="theme-color" content="#0d0718">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahsan-raza000.github.io/">
+<meta property="og:title" content="Ahsan Raza | Android &amp; Mobile Developer">
+<meta property="og:description" content="Real Android apps and web products: GlobTalk, SuitePepper, iLoad and more.">
+<meta property="og:image" content="https://ahsan-raza000.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d0718'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='16' font-weight='700' text-anchor='middle' fill='%23c8f542'%3EAR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ahsan Raza","jobTitle":"Android Developer","url":"https://ahsan-raza000.github.io/","address":{"@type":"PostalAddress","addressLocality":"Islamabad","addressCountry":"PK"},"sameAs":["https://github.com/Ahsan-Raza000","https://www.linkedin.com/in/ahsan-raza-918216261"]}</script>
 </head>
 <body>
-<header>
-  <div class="wrap"><nav>
-    <a class="logo" href="#top">Ahsan Raza</a>
-    <ul>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><button id="theme" aria-label="Toggle theme">◐</button></li>
-    </ul>
-  </nav></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Ahsan Raza, back to top">AR<span>.</span></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button id="theme" class="icon-btn" aria-label="Toggle light and dark theme">◐</button>
+    <button id="burger" class="icon-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+  </div>
 </header>
 
-<main id="top">
-<div class="wrap hero">
-  <div class="kicker">Android &amp; Mobile Developer · Islamabad, Pakistan</div>
-  <h1>I build calling, eSIM and production mobile apps.</h1>
-  <p>Android developer working in Kotlin (Jetpack Compose &amp; XML) on VoIP/SIP calling and eSIM features in a live global telecom app, with Flutter and Node.js backend experience. Currently at Ultranet, shipping GlobTalk.</p>
-  <div class="btns">
-    <a class="btn primary" href="#projects">View projects</a>
-    <a class="btn" href="https://github.com/Ahsan-Raza000" target="_blank" rel="noopener">GitHub</a>
-    <a class="btn" href="https://www.linkedin.com/in/ahsan-raza-918216261" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn" href="Ahsan Raza (Software Engineer).pdf" download>Résumé</a>
+<main id="main">
+<section class="hero" id="top">
+  <div class="aurora" aria-hidden="true"><i></i><i></i></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="container hero-inner">
+    <p class="status" data-hero><span class="dot"></span> Open to Android and mobile roles</p>
+    <p class="eyebrow" data-hero>Ahsan Raza · Android &amp; Mobile Developer · Islamabad</p>
+    <h1>
+      <span class="line"><span>Apps that call,</span></span>
+      <span class="line"><span>connect and <em>ship.</em></span></span>
+    </h1>
+    <p class="lead" data-hero>I build production Android apps in Kotlin, with VoIP/SIP calling and eSIM features in a live global telecom product, plus Flutter apps and full stack web platforms.</p>
+    <div class="actions" data-hero>
+      <a class="btn primary magnetic" href="#work">View My Work <span aria-hidden="true">↓</span></a>
+      <a class="btn magnetic" href="#contact">Contact Me</a>
+    </div>
+    <ul class="socials" data-hero>
+      <li><a href="https://github.com/Ahsan-Raza000" target="_blank" rel="noopener">GitHub ↗</a></li>
+      <li><a href="https://www.linkedin.com/in/ahsan-raza-918216261" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+      <li><a href="mailto:ahsanrazalangah0317@gmail.com">Email ↗</a></li>
+      <li><a href="Ahsan Raza (Software Engineer).pdf" download>Résumé ↓</a></li>
+    </ul>
   </div>
-  <div class="stats">
-    <div class="stat"><b>Kotlin</b><span>Compose · XML · MVVM</span></div>
-    <div class="stat"><b>SIP / VoIP</b><span>International calling</span></div>
-    <div class="stat"><b>eSIM</b><span>Plans, purchase, activation</span></div>
-    <div class="stat"><b>2024 to now</b><span>Professional Android work</span></div>
-  </div>
-</div>
+</section>
 
-<section id="projects"><div class="wrap">
-  <h2>Projects</h2>
-  <p class="sub">Recent work first.</p>
-  <div class="grid">
-    <article class="card featured">
-      <span class="tag">Current · Ultranet</span>
-      <h3>GlobTalk</h3>
-      <p>Live international calling and travel eSIM Android app. I work on SIP-based VoIP calling stability for calls to mobile and landline numbers, plus eSIM data plan browsing, purchase and activation, and voice call bundles.</p>
-      <div class="chips"><span class="chip">Kotlin</span><span class="chip">XML</span><span class="chip">MVVM</span><span class="chip">SIP/VoIP</span><span class="chip">eSIM</span><span class="chip">Retrofit</span></div>
-    </article>
-    <article class="card featured">
-      <span class="tag">Recent</span>
-      <h3>Remote Link System</h3>
-      <p>Self-hosted system to view and control an Android phone from any web browser. Screen, audio and input stream peer-to-peer over WebRTC, with Ed25519 key pairing, signed signaling and owner consent on the phone. Three parts: a Node.js/TypeScript relay, a browser controller and a Kotlin Android agent with tiered privileges (standard, shell, root).</p>
-      <div class="chips"><span class="chip">Kotlin</span><span class="chip">Compose</span><span class="chip">WebRTC</span><span class="chip">Node.js</span><span class="chip">TypeScript</span><span class="chip">Ed25519</span></div>
-    </article>
-    <article class="card featured">
-      <span class="tag">Recent</span>
-      <h3>Silent Phone Number Verification (SNA SDK)</h3>
-      <p>Android library that lets any app confirm a user's phone number through their mobile operator, with no SMS code. It routes the request over mobile data with ConnectivityManager, even when Wi-Fi is on, with strict OAuth 2.0 redirect validation, typed errors, retries, certificate pinning, unit tests and CI. All secrets stay out of the app.</p>
-      <div class="chips"><span class="chip">Kotlin</span><span class="chip">Coroutines</span><span class="chip">StateFlow</span><span class="chip">MVVM</span><span class="chip">Retrofit</span><span class="chip">OkHttp</span><span class="chip">OAuth 2.0</span><span class="chip">GSMA Open Gateway / CAMARA</span></div>
-    </article>
-    <article class="card">
-      <h3>Lead Management CRM</h3>
-      <p>Web CRM for a roofing and construction business: website quote forms feed an admin dashboard for searching leads and contacts, referral traffic analytics, and contact sync to GoHighLevel. Includes Meta Conversions API tracking.</p>
-      <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Firebase</span><span class="chip">GoHighLevel API</span><span class="chip">Meta CAPI</span><span class="chip">Recharts</span></div>
-    </article>
-    <article class="card">
-      <h3>SuitePepper</h3>
-      <p>Email client with IMAP, SMTP, CalDAV and CardDAV support, and offline caching via Room.</p>
-      <div class="chips"><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Room</span></div>
-    </article>
-    <article class="card">
-      <h3>DS Scanner</h3>
-      <p>Tyre warehouse management app with inventory tracking, location movement and product search.</p>
-      <div class="chips"><span class="chip">Kotlin</span><span class="chip">Compose</span></div>
-    </article>
-    <article class="card">
-      <h3>ILoad</h3>
-      <p>Logistics app for truck drivers using Google ML Kit scanning to extract data from documents automatically.</p>
-      <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">ML Kit</span></div>
-    </article>
-    <article class="card">
-      <h3>Emporium Furniture</h3>
-      <p>Sofa and furniture website with a RESTful API backend.</p>
-      <div class="chips"><span class="chip">MongoDB</span><span class="chip">Express</span><span class="chip">React</span><span class="chip">Node.js</span></div>
-    </article>
-    <article class="card">
-      <h3>Games E-Store Backend</h3>
-      <p>Backend with REST APIs for product listings, JWT authentication and order management.</p>
-      <div class="chips"><span class="chip">Node.js</span><span class="chip">MongoDB</span><span class="chip">JWT</span></div>
-    </article>
-    <article class="card">
-      <span class="tag">Final year project · QAU</span>
-      <h3>Mobile Metal Detector</h3>
-      <p>Android app that talks to an external analog metal detector over the phone's USB port through Arduino, built to log detection intensity, location and time, with Firebase sign-in and storage. Supervised by Dr. Khalid Saleem. The repository shows the USB serial link between the phone and Arduino.</p>
-      <p><a href="https://github.com/Ahsan-Raza000/Android-USB-Communication" target="_blank" rel="noopener">View on GitHub</a></p>
-      <div class="chips"><span class="chip">Kotlin</span><span class="chip">USB Serial</span><span class="chip">Arduino</span><span class="chip">Firebase</span><span class="chip">Location Services</span></div>
-    </article>
-  </div>
-  <p class="sub" style="margin-top:24px">More on <a href="https://github.com/Ahsan-Raza000" target="_blank" rel="noopener">GitHub</a>.</p>
-</div></section>
+<div class="marquee" aria-hidden="true"><div>
+  <span>Kotlin</span><span>Jetpack Compose</span><span>SIP / VoIP</span><span>eSIM</span><span>Flutter</span><span>Next.js</span><span>Node.js</span><span>WebRTC</span><span>Firebase</span>
+  <span>Kotlin</span><span>Jetpack Compose</span><span>SIP / VoIP</span><span>eSIM</span><span>Flutter</span><span>Next.js</span><span>Node.js</span><span>WebRTC</span><span>Firebase</span>
+</div></div>
 
-<section id="experience"><div class="wrap">
-  <h2>Experience</h2>
-  <p class="sub">Remote Agile/Scrum teams and production apps.</p>
-  <div class="timeline">
-    <div class="job"><h3>Android Developer · Ultranet</h3><div class="meta">Jul 2026 to Present · Islamabad, PK</div><ul>
-      <li>Work on GlobTalk's core modules: eSIM services and voice call bundles.</li>
-      <li>Improve SIP-based VoIP calling by fixing bugs and enhancing call handling and stability.</li>
-      <li>Enhance eSIM data plan browsing, purchase and activation flows.</li>
-      <li>Maintain REST APIs with Retrofit and Coroutines; ship updates to production.</li></ul></div>
-    <div class="job"><h3>Software Engineer &amp; Project Coordinator · Frosty Dynamics</h3><div class="meta">Feb 2026 to Jun 2026 · Remote</div><ul>
-      <li>Built REST APIs and backend services with Node.js, Express.js and MongoDB, cutting response time via query and middleware optimization.</li>
-      <li>Integrated 5+ third-party APIs and webhooks for real-time sync; led sprints in ClickUp.</li></ul></div>
-    <div class="job"><h3>Mobile App Developer · ByteShifted</h3><div class="meta">Dec 2024 to Jan 2026 · Copenhagen, Denmark (Remote)</div><ul>
-      <li>Built native Android apps (Kotlin, Compose, MVVM) and a Flutter app with Firebase, ML Kit and Room.</li>
-      <li>Wrote docs and user manuals for 2 shipped apps; reduced crash rate through QA and profiling.</li></ul></div>
-    <div class="job"><h3>Android Development Intern · Averroes Studios</h3><div class="meta">Sep 2024 to Nov 2024 · Islamabad, PK</div><ul>
-      <li>Built Android UI screens and integrated REST APIs in Kotlin under senior mentorship.</li></ul></div>
-  </div>
-</div></section>
+<section id="work" class="section">
+  <div class="container">
+    <header class="head">
+      <p class="eyebrow">01 · Featured work</p>
+      <h2 class="split">Real products, <em>in real hands.</em></h2>
+      <p>Three Android apps on Google Play and two live websites.</p>
+    </header>
 
-<section id="skills"><div class="wrap">
-  <h2>Skills</h2>
-  <p class="sub">What I use day to day.</p>
-  <div class="skills">
-    <div class="card"><h3>Android &amp; Mobile</h3><div class="chips"><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">XML</span><span class="chip">MVVM</span><span class="chip">Coroutines</span><span class="chip">StateFlow</span><span class="chip">ConnectivityManager</span><span class="chip">REST APIs</span><span class="chip">Room</span><span class="chip">Retrofit</span><span class="chip">OkHttp</span><span class="chip">ML Kit</span><span class="chip">Flutter</span></div></div>
-    <div class="card"><h3>Telecom &amp; VoIP</h3><div class="chips"><span class="chip">SIP</span><span class="chip">VoIP</span><span class="chip">Voice calling</span><span class="chip">eSIM</span><span class="chip">Call bundles</span><span class="chip">In-app payments</span><span class="chip">Silent Network Authentication</span><span class="chip">OAuth 2.0</span><span class="chip">GSMA Open Gateway / CAMARA</span></div></div>
-    <div class="card"><h3>Backend &amp; Web</h3><div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">MySQL</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">JWT</span><span class="chip">Webhooks</span></div></div>
-    <div class="card"><h3>Cloud &amp; Tools</h3><div class="chips"><span class="chip">Firebase</span><span class="chip">Git</span><span class="chip">Postman</span><span class="chip">Figma</span><span class="chip">ClickUp</span><span class="chip">GoHighLevel</span></div></div>
-  </div>
-</div></section>
+    <article class="case">
+      <a class="stage phones" href="https://play.google.com/store/apps/details?id=com.globtalkapp&amp;hl=en" target="_blank" rel="noopener" style="--glow:#e8622c" aria-label="GlobTalk on Google Play">
+        <img src="assets/projects/globtalk-5.webp" width="500" height="1024" loading="lazy" alt="GlobTalk flexible calling bundles screen">
+        <img src="assets/projects/globtalk-1.webp" width="500" height="1024" loading="lazy" alt="GlobTalk call and connect anywhere screen">
+        <img src="assets/projects/globtalk-6.webp" width="500" height="1024" loading="lazy" alt="GlobTalk global eSIM countries screen">
+      </a>
+      <div class="info">
+        <p class="cat">Android Development · Current, Ultranet</p>
+        <h3><img src="assets/projects/globtalk-icon.webp" width="52" height="52" loading="lazy" alt=""> GlobTalk</h3>
+        <p>International voice calls and travel eSIM data in one app. Call mobile and landline numbers worldwide, pay as you go or with bundles, and activate data plans without swapping SIMs.</p>
+        <h4>My contribution</h4>
+        <ul>
+          <li>Improve SIP based VoIP call handling and stability.</li>
+          <li>Enhance eSIM plan browsing, purchase and activation.</li>
+          <li>Work on voice call bundles and the REST API layer.</li>
+        </ul>
+        <div class="tags"><span>Kotlin</span><span>XML</span><span>MVVM</span><span>SIP/VoIP</span><span>eSIM</span><span>Retrofit</span><span>Coroutines</span></div>
+        <a class="btn magnetic" href="https://play.google.com/store/apps/details?id=com.globtalkapp&amp;hl=en" target="_blank" rel="noopener">View on Google Play ↗</a>
+      </div>
+    </article>
 
-<section id="education"><div class="wrap">
-  <h2>Education &amp; certifications</h2>
-  <p class="sub">&nbsp;</p>
-  <div class="edu">
-    <div class="card"><h3>BS Computer Science</h3><p>Quaid-i-Azam University, Islamabad · Sep 2020 to Jul 2024</p><p>Mobile App Development, Data Structures, OOP, Algorithms, Web Development, AI</p></div>
-    <div class="card"><h3>Certifications</h3><p>The Complete Android 14 &amp; Kotlin Development Masterclass, Udemy</p><p>Introduction to SQL: Web Development in PHP, University of Michigan</p></div>
-  </div>
-</div></section>
+    <article class="case flip">
+      <a class="stage phones" href="https://play.google.com/store/apps/details?id=net.peppermail" target="_blank" rel="noopener" style="--glow:#3457d5" aria-label="SuitePepper on Google Play">
+        <img src="assets/projects/suitepepper-3.webp" width="360" height="760" loading="lazy" alt="SuitePepper contacts screen">
+        <img src="assets/projects/suitepepper-1.webp" width="360" height="760" loading="lazy" alt="SuitePepper inbox screen">
+        <img src="assets/projects/suitepepper-5.webp" width="360" height="760" loading="lazy" alt="SuitePepper calendar screen">
+      </a>
+      <div class="info">
+        <p class="cat">Android Development · Email and productivity</p>
+        <h3><img src="assets/projects/suitepepper-icon.webp" width="52" height="52" loading="lazy" alt=""> SuitePepper</h3>
+        <p>The dedicated email client for HostPepper customers: a unified inbox, multiple accounts, contacts, calendar scheduling and filters to keep mail organised.</p>
+        <h4>My contribution</h4>
+        <ul>
+          <li>Native app in Kotlin and Jetpack Compose.</li>
+          <li>Mail, calendar and contact sync over IMAP, SMTP, CalDAV and CardDAV.</li>
+          <li>Offline caching with Room.</li>
+        </ul>
+        <div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Room</span><span>IMAP / SMTP</span><span>CalDAV</span><span>CardDAV</span></div>
+        <a class="btn magnetic" href="https://play.google.com/store/apps/details?id=net.peppermail" target="_blank" rel="noopener">View on Google Play ↗</a>
+      </div>
+    </article>
 
-<section id="contact"><div class="wrap contact">
-  <h2>Let's work together</h2>
-  <p>Open to Android and mobile roles. The quickest way to reach me is email.</p>
-  <div class="links">
-    <a class="btn primary" href="mailto:ahsanrazalangah0317@gmail.com">ahsanrazalangah0317@gmail.com</a>
-    <a class="btn" href="https://www.linkedin.com/in/ahsan-raza-918216261" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn" href="https://github.com/Ahsan-Raza000" target="_blank" rel="noopener">GitHub</a>
+    <article class="case">
+      <a class="stage phones" href="https://play.google.com/store/apps/details?id=io.byteshifted.iload&amp;hl=en" target="_blank" rel="noopener" style="--glow:#0a78b8" aria-label="iLoad on Google Play">
+        <img src="assets/projects/iload-2.webp" width="540" height="960" loading="lazy" alt="iLoad update equipment screens">
+        <img src="assets/projects/iload-1.webp" width="540" height="960" loading="lazy" alt="iLoad job search and job details screens">
+        <img src="assets/projects/iload-3.webp" width="540" height="960" loading="lazy" alt="iLoad container photo upload screen">
+      </a>
+      <div class="info">
+        <p class="cat">Mobile Development · Logistics</p>
+        <h3><img src="assets/projects/iload-icon.webp" width="52" height="52" loading="lazy" alt=""> iLoad</h3>
+        <p>A driver app for Horizon Trucking vendor drivers to view assigned jobs, update job statuses, capture container photos and send information to dispatch in real time.</p>
+        <h4>My contribution</h4>
+        <ul>
+          <li>Flutter development with REST API integration.</li>
+          <li>Google ML Kit scanning for automated document data extraction.</li>
+        </ul>
+        <div class="tags"><span>Flutter</span><span>Dart</span><span>Google ML Kit</span><span>REST APIs</span></div>
+        <a class="btn magnetic" href="https://play.google.com/store/apps/details?id=io.byteshifted.iload&amp;hl=en" target="_blank" rel="noopener">View on Google Play ↗</a>
+      </div>
+    </article>
+
+    <article class="case wide">
+      <a class="stage browser" href="https://www.crescentbuilders.co/" target="_blank" rel="noopener" style="--glow:#c9a54a" aria-label="Visit The Crescent Builders website">
+        <div class="win main"><div class="bar"><i></i><i></i><i></i><b>crescentbuilders.co</b></div><img src="assets/projects/crescent-1.webp" width="1200" height="750" loading="lazy" alt="The Crescent Builders homepage"></div>
+        <div class="win side a"><img src="assets/projects/crescent-2.webp" width="1200" height="750" loading="lazy" alt="Crescent Builders roofing and construction solutions section"></div>
+        <div class="win side b"><img src="assets/projects/crescent-3.webp" width="1200" height="750" loading="lazy" alt="Crescent Builders construction services section"></div>
+      </a>
+      <div class="info">
+        <p class="cat">Web Development · Marketing site and lead CRM</p>
+        <h3>The Crescent Builders</h3>
+        <p>Website for a US roofing and construction company, connected to a lead management dashboard.</p>
+        <h4>What was built</h4>
+        <ul>
+          <li>Quote forms that feed an admin dashboard for leads and contacts.</li>
+          <li>Referral traffic analytics and contact sync to GoHighLevel.</li>
+          <li>Meta Conversions API tracking.</li>
+        </ul>
+        <div class="tags"><span>Next.js</span><span>React</span><span>Tailwind CSS</span><span>Firebase</span><span>GoHighLevel API</span><span>Meta CAPI</span></div>
+        <a class="btn magnetic" href="https://www.crescentbuilders.co/" target="_blank" rel="noopener">Visit Live Website ↗</a>
+      </div>
+    </article>
+
+    <article class="case wide flip">
+      <a class="stage browser" href="https://gamestoreisb.com/" target="_blank" rel="noopener" style="--glow:#ff6a00" aria-label="Visit Game Store ISB website">
+        <div class="win main"><div class="bar"><i></i><i></i><i></i><b>gamestoreisb.com</b></div><img src="assets/projects/gamestore-1.webp" width="1200" height="750" loading="lazy" alt="Game Store ISB homepage"></div>
+        <div class="win side a"><img src="assets/projects/gamestore-2.webp" width="1200" height="750" loading="lazy" alt="Game Store ISB gift cards and featured products"></div>
+        <div class="win side b"><img src="assets/projects/gamestore-3.webp" width="1200" height="750" loading="lazy" alt="Game Store ISB promotional product banners"></div>
+      </a>
+      <div class="info">
+        <p class="cat">Web Development · E-commerce</p>
+        <h3>Game E Store</h3>
+        <p>An online store for PlayStation, Xbox, Nintendo Switch and PC gaming in Pakistan, with category browsing, search, gift cards, wishlist and cart.</p>
+        <h4>What was built</h4>
+        <ul>
+          <li>REST APIs for product listings and order management.</li>
+          <li>JWT authentication and a separate admin dashboard.</li>
+        </ul>
+        <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span><span>Cloudinary</span></div>
+        <a class="btn magnetic" href="https://gamestoreisb.com/" target="_blank" rel="noopener">Visit Live Website ↗</a>
+      </div>
+    </article>
+
+    <h3 class="sub-head">More engineering work</h3>
+    <div class="bento">
+      <article class="tile span2">
+        <p class="cat">Android SDK</p>
+        <h4>Silent Phone Number Verification (SNA SDK)</h4>
+        <p>Lets any app confirm a phone number through the mobile operator with no SMS code. Routes the request over mobile data even on Wi-Fi, with strict OAuth 2.0 redirect validation, typed errors, retries, certificate pinning, unit tests and CI.</p>
+        <div class="tags"><span>Kotlin</span><span>Coroutines</span><span>StateFlow</span><span>MVVM</span><span>OkHttp</span><span>GSMA Open Gateway / CAMARA</span></div>
+      </article>
+      <article class="tile">
+        <p class="cat">Systems</p>
+        <h4>Remote Link System</h4>
+        <p>Self hosted control of an Android phone from a browser over peer to peer WebRTC, with Ed25519 pairing and on device consent.</p>
+        <div class="tags"><span>Kotlin</span><span>WebRTC</span><span>Node.js</span><span>TypeScript</span></div>
+      </article>
+      <article class="tile">
+        <p class="cat">Android</p>
+        <h4>DS Scanner</h4>
+        <p>Tyre warehouse management with inventory tracking, location movement and product search.</p>
+        <div class="tags"><span>Kotlin</span><span>Compose</span></div>
+      </article>
+      <article class="tile">
+        <p class="cat">Web</p>
+        <h4>Emporium Furniture</h4>
+        <p>Sofa and furniture website with a RESTful API backend.</p>
+        <div class="tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div>
+      </article>
+      <article class="tile">
+        <p class="cat">Final year project · QAU</p>
+        <h4>Mobile Metal Detector</h4>
+        <p>Android app talking to an analog metal detector through Arduino over USB, designed to log intensity, location and time with Firebase. Supervised by Dr. Khalid Saleem. The repository shows the USB serial link.</p>
+        <div class="tags"><span>Kotlin</span><span>USB Serial</span><span>Arduino</span><span>Firebase</span></div>
+        <a class="link" href="https://github.com/Ahsan-Raza000/Android-USB-Communication" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </article>
+    </div>
   </div>
-</div></section>
+</section>
+
+<section id="about" class="section">
+  <div class="container about">
+    <header class="head">
+      <p class="eyebrow">02 · About</p>
+      <h2 class="split">Mobile first, <em>full stack aware.</em></h2>
+    </header>
+    <div class="about-grid">
+      <div class="statement reveal">
+        <p>I'm an Android and mobile developer working in Kotlin (Jetpack Compose and XML), currently at Ultranet on GlobTalk. I've shipped apps for remote teams in Pakistan and Denmark, and built Node.js backends that those kinds of apps depend on.</p>
+        <p class="muted">I care about stable releases: QA testing, profiling, debugging and clear documentation.</p>
+      </div>
+      <dl class="facts reveal">
+        <div><dt data-count="2024">2024</dt><dd>Building professionally since</dd></div>
+        <div><dt data-count="3">3</dt><dd>Featured apps on Google Play</dd></div>
+        <div><dt data-count="4">4</dt><dd>Companies worked with</dd></div>
+      </dl>
+      <div class="panel reveal">
+        <h3>Areas of expertise</h3>
+        <ul><li>Native Android apps</li><li>VoIP calling and eSIM</li><li>Flutter apps</li><li>REST APIs and backends</li></ul>
+      </div>
+      <div class="panel reveal">
+        <h3>Strengths</h3>
+        <ul><li>Agile/Scrum in remote teams</li><li>Performance profiling and QA</li><li>Technical documentation</li><li>Project coordination</li></ul>
+      </div>
+      <div class="panel reveal">
+        <h3>Education</h3>
+        <p><b>BS Computer Science</b><br>Quaid-i-Azam University, Islamabad<br><span class="muted">Sep 2020 to Jul 2024</span></p>
+        <p class="muted">Mobile App Development, Data Structures, OOP, Algorithms, Web Development, AI</p>
+      </div>
+      <div class="panel reveal">
+        <h3>Certifications</h3>
+        <p><b>The Complete Android 14 &amp; Kotlin Development Masterclass</b><br><span class="muted">Udemy</span></p>
+        <p><b>Introduction to SQL: Web Development in PHP</b><br><span class="muted">University of Michigan</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <div class="container">
+    <header class="head">
+      <p class="eyebrow">03 · Skills</p>
+      <h2 class="split">The toolkit <em>behind the work.</em></h2>
+    </header>
+    <div class="skills">
+      <div class="skill reveal wide"><h3>Android Development</h3><ul><li>Kotlin</li><li>Jetpack Compose</li><li>XML</li><li>MVVM</li><li>MVP</li><li>Coroutines</li><li>StateFlow</li><li>Room</li><li>Retrofit</li><li>OkHttp</li><li>ConnectivityManager</li><li>Material Design</li><li>ML Kit</li><li>Flutter</li><li>Dart</li></ul></div>
+      <div class="skill reveal"><h3>Telecom &amp; VoIP</h3><ul><li>SIP</li><li>VoIP</li><li>Voice calling</li><li>eSIM</li><li>Call bundles</li><li>In-app payments</li><li>Silent Network Authentication</li><li>GSMA Open Gateway / CAMARA</li></ul></div>
+      <div class="skill reveal"><h3>Frontend</h3><ul><li>React</li><li>Next.js</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li></ul></div>
+      <div class="skill reveal"><h3>Backend</h3><ul><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>JWT</li><li>OAuth 2.0</li><li>Webhooks</li></ul></div>
+      <div class="skill reveal"><h3>Databases</h3><ul><li>MongoDB</li><li>MySQL</li><li>Room</li><li>Firestore</li><li>Realtime DB</li></ul></div>
+      <div class="skill reveal wide"><h3>Tools &amp; Platforms</h3><ul><li>Firebase</li><li>Crashlytics</li><li>Git</li><li>GitHub</li><li>Android Studio</li><li>Postman</li><li>Figma</li><li>ClickUp</li><li>GoHighLevel</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section">
+  <div class="container">
+    <header class="head">
+      <p class="eyebrow">04 · Experience</p>
+      <h2 class="split">The journey <em>so far.</em></h2>
+    </header>
+    <ol class="timeline">
+      <li class="job reveal">
+        <p class="when">Jul 2026 to Present</p>
+        <details open><summary><h3>Android Developer</h3><p>Ultranet · Islamabad, PK</p></summary>
+          <ul><li>Work on GlobTalk's core modules: eSIM services and voice call bundles.</li><li>Improve SIP based VoIP calling by fixing bugs and enhancing call handling and stability.</li><li>Enhance eSIM data plan browsing, purchase and activation flows.</li><li>Maintain REST APIs with Retrofit and Coroutines; ship updates to production.</li></ul></details>
+      </li>
+      <li class="job reveal">
+        <p class="when">Feb 2026 to Jun 2026</p>
+        <details open><summary><h3>Software Engineer &amp; Project Coordinator</h3><p>Frosty Dynamics · Remote</p></summary>
+          <ul><li>Built REST APIs and backend services with Node.js, Express.js and MongoDB, cutting response time via query and middleware optimisation.</li><li>Integrated 5+ third party APIs and webhooks for real time sync; led sprints in ClickUp.</li></ul></details>
+      </li>
+      <li class="job reveal">
+        <p class="when">Dec 2024 to Jan 2026</p>
+        <details><summary><h3>Mobile App Developer</h3><p>ByteShifted · Copenhagen, Denmark (Remote)</p></summary>
+          <ul><li>Built native Android apps (Kotlin, Compose, MVVM) and a Flutter app with Firebase, ML Kit and Room.</li><li>Wrote docs and user manuals for 2 shipped apps; reduced crash rate through QA and profiling.</li></ul></details>
+      </li>
+      <li class="job reveal">
+        <p class="when">Sep 2024 to Nov 2024</p>
+        <details><summary><h3>Android Development Intern</h3><p>Averroes Studios · Islamabad, PK</p></summary>
+          <ul><li>Built Android UI screens and integrated REST APIs in Kotlin under senior mentorship.</li></ul></details>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="container">
+    <p class="eyebrow">05 · Contact</p>
+    <h2 class="split">Let's build something <em>people use.</em></h2>
+    <p class="lead">Open to Android and mobile roles. The quickest way to reach me is email.</p>
+    <a class="orb magnetic" href="mailto:ahsanrazalangah0317@gmail.com"><span>Say hello ↗</span></a>
+    <p class="mail"><a href="mailto:ahsanrazalangah0317@gmail.com">ahsanrazalangah0317@gmail.com</a>
+      <button id="copy" class="chip-btn" data-email="ahsanrazalangah0317@gmail.com">Copy</button></p>
+    <ul class="socials center">
+      <li><a href="https://github.com/Ahsan-Raza000" target="_blank" rel="noopener">GitHub ↗</a></li>
+      <li><a href="https://www.linkedin.com/in/ahsan-raza-918216261" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+      <li><a href="Ahsan Raza (Software Engineer).pdf" download>Résumé ↓</a></li>
+    </ul>
+  </div>
+</section>
 </main>
-<footer><div class="wrap">© <span id="y"></span> Ahsan Raza</div></footer>
-<script>
-document.getElementById('y').textContent=new Date().getFullYear();
-const r=document.documentElement;
-try{const s=localStorage.getItem('theme');if(s)r.dataset.theme=s}catch(e){}
-document.getElementById('theme').onclick=()=>{
-  const dark=r.dataset.theme?r.dataset.theme==='dark':!matchMedia('(prefers-color-scheme: light)').matches;
-  r.dataset.theme=dark?'light':'dark';
-  try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}
-};
-</script>
+
+<footer class="footer">
+  <div class="big" aria-hidden="true">AHSAN RAZA</div>
+  <div class="container foot-row"><span>© <span id="year"></span> Ahsan Raza · Islamabad</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script defer src="js/scene.js"></script>
+<script defer src="js/main.js"></script>
 </body>
 </html>
